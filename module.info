@@ -1,0 +1,4 @@
+Name: iDoit
+Version: 0.1.0
+Depends: Director
+Description: Provides i-doit CMDB objects as import sources for Icinga Director
